@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html class="scroll-smooth" lang="en">
+<head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <title>Lena Cate Müller | Relationship &amp; Psychology Expert</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&amp;family=Plus+Jakarta+Sans:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "outline": "#7d766e",
+                        "surface-variant": "#e6e1e0",
+                        "surface-dim": "#ddd9d7",
+                        "on-error": "#ffffff",
+                        "tertiary-fixed-dim": "#f0bd8b",
+                        "primary-fixed-dim": "#cec5bb",
+                        "on-secondary-fixed": "#211a14",
+                        "inverse-on-surface": "#f4f0ee",
+                        "on-surface-variant": "#4b463f",
+                        "secondary": "#675d54",
+                        "on-surface": "#1c1b1b",
+                        "secondary-fixed-dim": "#d2c4b9",
+                        "surface-bright": "#fdf8f6",
+                        "inverse-primary": "#cec5bb",
+                        "on-tertiary-fixed": "#2c1600",
+                        "error": "#ba1a1a",
+                        "primary": "#645d55",
+                        "on-primary-fixed": "#1f1b14",
+                        "surface-container": "#f2edeb",
+                        "surface-container-highest": "#e6e1e0",
+                        "on-primary-fixed-variant": "#4c463e",
+                        "on-secondary": "#ffffff",
+                        "on-background": "#1c1b1b",
+                        "on-error-container": "#93000a",
+                        "background": "#fdf8f6",
+                        "surface-container-high": "#ece7e5",
+                        "on-tertiary-fixed-variant": "#623f18",
+                        "error-container": "#ffdad6",
+                        "outline-variant": "#cec5bc",
+                        "on-secondary-container": "#6b6158",
+                        "surface-container-lowest": "#ffffff",
+                        "surface-container-low": "#f7f3f1",
+                        "on-secondary-fixed-variant": "#4e453d",
+                        "primary-container": "#f5ebe0",
+                        "tertiary": "#7d562d",
+                        "on-primary": "#ffffff",
+                        "on-tertiary-container": "#8b6238",
+                        "tertiary-container": "#ffe9d7",
+                        "on-tertiary": "#ffffff",
+                        "tertiary-fixed": "#ffdcbd",
+                        "surface-tint": "#645d55",
+                        "inverse-surface": "#31302f",
+                        "primary-fixed": "#ebe1d6",
+                        "secondary-fixed": "#eee0d5",
+                        "surface": "#fdf8f6",
+                        "secondary-container": "#ebddd2",
+                        "on-primary-container": "#706a61"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "2xl": "24px",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "sm": "12px",
+                        "lg": "48px",
+                        "container-padding-desktop": "120px",
+                        "gutter": "24px",
+                        "md": "24px",
+                        "xs": "4px",
+                        "xl": "80px",
+                        "container-padding-mobile": "20px",
+                        "base": "8px"
+                    },
+                    "fontFamily": {
+                        "display-lg": ["Playfair Display"],
+                        "headline-sm": ["Playfair Display"],
+                        "label-md": ["Plus Jakarta Sans"],
+                        "body-md": ["Plus Jakarta Sans"],
+                        "display-lg-mobile": ["Playfair Display"],
+                        "caption": ["Plus Jakarta Sans"],
+                        "headline-md": ["Playfair Display"],
+                        "body-lg": ["Plus Jakarta Sans"]
+                    },
+                    "fontSize": {
+                        "display-lg": ["48px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "600"}],
+                        "headline-sm": ["24px", {"lineHeight": "1.4", "fontWeight": "500"}],
+                        "label-md": ["14px", {"lineHeight": "1.2", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                        "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                        "display-lg-mobile": ["36px", {"lineHeight": "1.2", "fontWeight": "600"}],
+                        "caption": ["12px", {"lineHeight": "1.4", "fontWeight": "400"}],
+                        "headline-md": ["32px", {"lineHeight": "1.3", "fontWeight": "500"}],
+                        "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}]
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            background-color: #fdf8f6;
+            color: #1c1b1b;
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(20px);
+            border: 1px solid rgba(238, 224, 213, 0.5);
+        }
+        .hover-lift {
+            transition: transform 0.4s cubic-bezier(0.2, 1, 0.3, 1), box-shadow 0.4s ease;
+        }
+        .hover-lift:hover {
+            transform: translateY(-8px);
+            box-shadow: 0px 20px 40px rgba(212, 163, 115, 0.1);
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+        .reveal {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.8s ease-out;
+        }
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    </style>
+</head>
+<body class="font-body-md overflow-x-hidden">
+    <!-- TopAppBar -->
+    <header class="fixed top-0 w-full z-[100] h-20 bg-surface/80 backdrop-blur-2xl shadow-[0px_10px_30px_rgba(212,163,115,0.05)] flex items-center">
+        <div class="flex justify-between items-center w-full px-container-padding-mobile md:px-container-padding-desktop max-w-screen-2xl mx-auto relative">
+            <div class="flex items-center gap-3">
+                <span class="material-symbols-outlined text-primary text-3xl">spa</span>
+                <span class="font-display-lg text-headline-sm tracking-tight text-on-surface">Lena Cate Müller</span>
+            </div>
+            <nav class="hidden md:flex gap-xl">
+                <a class="text-on-surface-variant hover:text-primary transition-colors font-medium" href="#about">About</a>
+                <a class="text-on-surface-variant hover:text-primary transition-colors font-medium" href="#topics">Topics</a>
+                <a class="text-primary font-medium border-b border-primary/30" href="#articles">Articles</a>
+                <a class="text-on-surface-variant hover:text-primary transition-colors font-medium" href="#testimonials">Kind Words</a>
+            </nav>
+            <button id="mobile-menu-btn" class="md:hidden text-primary focus:outline-none">
+                <span class="material-symbols-outlined text-3xl">menu</span>
+            </button>
+            
+            <!-- Mobile Navigation Dropdown -->
+            <div id="mobile-menu" class="hidden absolute top-full left-0 w-full bg-surface/95 backdrop-blur-2xl shadow-lg border-b border-surface-variant/50 flex flex-col p-md gap-md md:hidden z-50">
+                <a class="mobile-nav-link text-on-surface-variant hover:text-primary transition-colors font-medium py-2 px-4" href="#about">About</a>
+                <a class="mobile-nav-link text-on-surface-variant hover:text-primary transition-colors font-medium py-2 px-4" href="#topics">Topics</a>
+                <a class="mobile-nav-link text-primary font-medium py-2 px-4" href="#articles">Articles</a>
+                <a class="mobile-nav-link text-on-surface-variant hover:text-primary transition-colors font-medium py-2 px-4" href="#testimonials">Kind Words</a>
+            </div>
+        </div>
+    </header>
+
+    <main class="pt-20">
+        <!-- Hero Section -->
+        <section class="relative min-h-[90vh] flex items-center px-container-padding-mobile md:px-container-padding-desktop py-md md:py-xl">
+            <div class="max-w-screen-2xl mx-auto w-full grid grid-cols-1 md:grid-cols-12 gap-md md:gap-xl items-center">
+                <div class="md:col-span-7 space-y-sm md:space-y-md reveal active order-2 md:order-1 text-center md:text-left">
+                    <h1 class="font-display-lg text-display-lg-mobile md:text-display-lg text-on-surface leading-tight">
+                        Understand Love, Relationships &amp; Human Behavior Better
+                    </h1>
+                    <p class="font-body-lg text-body-lg text-secondary max-w-xl mx-auto md:mx-0">
+                        Practical psychology insights, dating tips, and self-growth guidance designed to help you navigate the complexities of modern intimacy.
+                    </p>
+                    <div class="flex flex-col sm:flex-row justify-center md:justify-start gap-sm md:gap-md pt-base">
+                        <a class="bg-primary hover:bg-on-primary-fixed-variant text-on-primary font-label-md px-md md:px-xl py-md rounded-full hover-lift flex items-center justify-center gap-2" href="#articles">
+                            Explore Articles <span class="material-symbols-outlined text-sm">arrow_forward</span>
+                        </a>
+                        <a class="border border-primary/30 bg-primary/5 hover:bg-primary/10 text-primary font-label-md px-md md:px-xl py-md rounded-full transition-all text-center" href="#about">
+                            Start Learning
+                        </a>
+                    </div>
+                </div>
+                <div class="md:col-span-5 relative reveal active order-1 md:order-2 px-md md:px-0">
+                    <div class="relative z-10 rounded-2xl overflow-hidden shadow-xl aspect-[4/5] hover-lift max-w-sm mx-auto md:max-w-none">
+                        <img alt="Lena Cate Müller" class="w-full h-full object-cover" src="Image-4.jpg"/>
+                    </div>
+                    <div class="absolute -bottom-8 -left-8 w-48 h-48 bg-tertiary-container/40 rounded-full blur-3xl -z-10"></div>
+                    <div class="absolute -top-8 -right-8 w-64 h-64 bg-primary-container/40 rounded-full blur-3xl -z-10"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section class="py-lg md:py-xl px-container-padding-mobile md:px-container-padding-desktop bg-surface-container-low" id="about">
+            <div class="max-w-4xl mx-auto reveal">
+                <div class="glass-card p-md sm:p-xl md:p-24 rounded-2xl shadow-sm text-center">
+                    <span class="font-label-md text-primary tracking-widest uppercase mb-sm md:mb-md block">The Approach</span>
+                    <h2 class="font-headline-md text-headline-md text-on-surface mb-sm md:mb-md">Sophisticated Insights for the Modern Soul</h2>
+                    <p class="font-body-lg text-secondary leading-relaxed mb-md md:lg">
+                        Lena Cate Müller is a leading voice in relational psychology. Her work bridges the gap between clinical research and daily lived experience, offering a "Sophisticated Confidante" perspective on dating, attachment styles, and emotional resilience. She believes that self-growth is the cornerstone of every healthy partnership.
+                    </p>
+                    <div class="flex flex-wrap justify-center gap-sm">
+                        <div class="bg-secondary-container/50 px-md py-xs rounded-full text-caption font-label-md text-primary">Certified Expert</div>
+                        <div class="bg-secondary-container/50 px-md py-xs rounded-full text-caption font-label-md text-primary">Relationship Coach</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Featured Topics -->
+        <section class="py-lg md:py-xl px-container-padding-mobile md:px-container-padding-desktop" id="topics">
+            <div class="max-w-screen-2xl mx-auto">
+                <div class="flex justify-between items-end mb-md md:mb-xl reveal">
+                    <div>
+                        <h2 class="font-headline-md text-headline-md text-on-surface">Curated Focus Areas</h2>
+                        <p class="text-secondary mt-2">Foundational pillars for your personal journey.</p>
+                    </div>
+                </div>
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter">
+                    <!-- Card 1 -->
+                    <div class="glass-card p-md md:p-xl rounded-2xl hover-lift reveal">
+                        <span class="material-symbols-outlined text-tertiary text-4xl mb-sm md:mb-md">favorite</span>
+                        <h3 class="font-headline-sm text-headline-sm text-on-surface mb-sm">Dating Advice</h3>
+                        <p class="text-secondary font-body-md">Navigating the digital dating landscape with intention and dignity.</p>
+                    </div>
+                    <!-- Card 2 -->
+                    <div class="glass-card p-md md:p-xl rounded-2xl hover-lift reveal">
+                        <span class="material-symbols-outlined text-tertiary text-4xl mb-sm md:mb-md">psychology</span>
+                        <h3 class="font-headline-sm text-headline-sm text-on-surface mb-sm">Psychology</h3>
+                        <p class="text-secondary font-body-md">Understanding the subconscious drivers behind your behaviors.</p>
+                    </div>
+                    <!-- Card 3 -->
+                    <div class="glass-card p-md md:p-xl rounded-2xl hover-lift reveal">
+                        <span class="material-symbols-outlined text-tertiary text-4xl mb-sm md:mb-md">diversity_3</span>
+                        <h3 class="font-headline-sm text-headline-sm text-on-surface mb-sm">Relationships</h3>
+                        <p class="text-secondary font-body-md">Building secure bonds that stand the test of time and conflict.</p>
+                    </div>
+                    <!-- Card 4 -->
+                    <div class="glass-card p-md md:p-xl rounded-2xl hover-lift reveal">
+                        <span class="material-symbols-outlined text-tertiary text-4xl mb-sm md:mb-md">self_improvement</span>
+                        <h3 class="font-headline-sm text-headline-sm text-on-surface mb-sm">Self Growth</h3>
+                        <p class="text-secondary font-body-md">Cultivating confidence from within to attract the life you want.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Latest Articles -->
+        <section class="py-lg md:py-xl px-container-padding-mobile md:px-container-padding-desktop bg-surface-container" id="articles">
+            <div class="max-w-screen-2xl mx-auto">
+                <div class="text-center mb-md md:mb-xl reveal">
+                    <h2 class="font-headline-md text-headline-md text-on-surface">Latest Insights</h2>
+                    <p class="text-secondary mt-2">Depth and clarity on the human heart.</p>
+                </div>
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-md md:gap-xl">
+                    <!-- Article 1 -->
+                    <article class="flex flex-col bg-surface rounded-2xl overflow-hidden hover-lift reveal">
+                        <div class="aspect-[16/10] overflow-hidden">
+                            <img class="w-full h-full object-cover" data-alt="A soft-focus minimalist aesthetic image of two translucent glass rings interlocking, bathed in warm golden hour light and soft pink hues, symbolizing human connection." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDzIUE0lkl_IyA94exBeC4cjaOmNELll_X7NjeQP1pbQy3bQPhJQlqpeXD0-Qxnk1eSdhSYskbUViKUGjcq7yylW-DLT713UiC8BmjFO_BYzxSsEY9BxSEC6ocfmGHTtwihHlEoq7Zc-7cK-etahNzMRT-wqsjBpK_eOoEE0ZlpjIh_OCCVL_iangaQz-mb2Wd4HW0J6fvEYFjphbRmq-HrU4wZvPtm5shSBpsFuKHd-gUKmGUG0u8LUkY5Pwq5O1O6vDf1ImrXN6Y"/>
+                        </div>
+                        <div class="p-md md:p-lg space-y-sm md:space-y-md flex-1 flex flex-col justify-between">
+                            <div class="space-y-sm">
+                                <div class="bg-primary-container text-primary text-[10px] uppercase font-label-md px-sm py-1 rounded-full w-fit">Behavior</div>
+                                <h3 class="font-headline-sm text-headline-sm text-on-surface">Why People Fall Too Fast</h3>
+                                <p class="text-secondary line-clamp-2">Exploring the dopamine rush of early infatuation and how to pace yourself for true connection.</p>
+                            </div>
+                            <a class="text-primary font-label-md flex items-center gap-1 group mt-4 read-more-btn" data-article="article1" href="#">
+                                Read More <span class="material-symbols-outlined text-sm group-hover:translate-x-1 transition-transform">east</span>
+                            </a>
+                        </div>
+                    </article>
+                      <!-- Article 2 -->
+                    <article class="flex flex-col bg-surface rounded-2xl overflow-hidden hover-lift reveal">
+                        <div class="aspect-[16/10] overflow-hidden">
+                            <img class="w-full h-full object-cover" data-alt="Abstract translucent 3D shapes representing human hands reaching toward a floating glass sphere in a serene, high-key light beige and pastel pink environment." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDzIUE0lkl_IyA94exBeC4cjaOmNELll_X7NjeQP1pbQy3bQPhJQlqpeXD0-Qxnk1eSdhSYskbUViKUGjcq7yylW-DLT713UiC8BmjFO_BYzxSsEY9BxSEC6ocfmGHTtwihHlEoq7Zc-7cK-etahNzMRT-wqsjBpK_eOoEE0ZlpjIh_OCCVL_iangaQz-mb2Wd4HW0J6fvEYFjphbRmq-HrU4wZvPtm5shSBpsFuKHd-gUKmGUG0u8LUkY5Pwq5O1O6vDf1ImrXN6Y"/>
+                        </div>
+                        <div class="p-md md:p-lg space-y-sm md:space-y-md flex-1 flex flex-col justify-between">
+                            <div class="space-y-sm">
+                                <div class="bg-primary-container text-primary text-[10px] uppercase font-label-md px-sm py-1 rounded-full w-fit">Science</div>
+                                <h3 class="font-headline-sm text-headline-sm text-on-surface">Attachment Styles Explained</h3>
+                                <p class="text-secondary line-clamp-2">How your childhood wiring influences your adult dating patterns and how to move toward security.</p>
+                            </div>
+                            <a class="text-primary font-label-md flex items-center gap-1 group mt-4 read-more-btn" data-article="article2" href="#">
+                                Read More <span class="material-symbols-outline
